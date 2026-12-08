@@ -27,8 +27,6 @@ export default function LandingPage() {
             {/* Left Column: Heading & CTAs */}
             <div className="lg:col-span-7 space-y-6 text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold tracking-wide border border-emerald-200">
-                <Sparkles className="w-4 h-4 text-emerald-600" />
-                <span>Next-Generation Agricultural AI Intelligence</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">

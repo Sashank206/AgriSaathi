@@ -1,0 +1,54 @@
+================================================================================
+  AgriSaathi Plant Disease Recognition Model - Classification Report
+================================================================================
+
+Model File:    ml\saved_models\full_plant_disease_model.keras
+Test Dataset:  ml\datasets\plant_dataset
+Class Mapping: ml\saved_models\class_mapping.json
+Test Accuracy: 94.03%
+
+                                                    precision    recall  f1-score   support
+
+                                Apple___Apple_scab     0.9292    0.7091    0.8043       629
+                                 Apple___Black_rot     0.9204    0.9678    0.9435       621
+                          Apple___Cedar_apple_rust     0.9114    0.7855    0.8438       275
+                                   Apple___healthy     0.9468    0.8875    0.9162      1645
+                               Blueberry___healthy     0.9638    0.9920    0.9777      1502
+          Cherry_(including_sour)___Powdery_mildew     0.9891    0.9525    0.9705      1052
+                 Cherry_(including_sour)___healthy     0.9673    0.9684    0.9678       854
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot     0.8968    0.6101    0.7262       513
+                       Corn_(maize)___Common_rust_     0.9958    0.9958    0.9958      1192
+               Corn_(maize)___Northern_Leaf_Blight     0.8269    0.9310    0.8758       985
+                            Corn_(maize)___healthy     0.9897    0.9923    0.9910      1162
+                                 Grape___Black_rot     0.9210    0.8788    0.8994      1180
+                      Grape___Esca_(Black_Measles)     0.8690    0.9877    0.9245      1383
+        Grape___Leaf_blight_(Isariopsis_Leaf_Spot)     0.9578    0.9712    0.9645      1076
+                                   Grape___healthy     0.9606    0.9787    0.9696       423
+          Orange___Haunglongbing_(Citrus_greening)     0.9949    0.9936    0.9943      5507
+                            Peach___Bacterial_spot     0.9700    0.9020    0.9348      2297
+                                   Peach___healthy     0.9799    0.9472    0.9633       360
+                     Pepper,_bell___Bacterial_spot     0.9487    0.8716    0.9085       997
+                            Pepper,_bell___healthy     0.9874    0.8457    0.9111      1478
+                             Potato___Early_blight     0.9366    0.9610    0.9487      1000
+                              Potato___Late_blight     0.8512    0.8980    0.8740      1000
+                                  Potato___healthy     0.9216    0.6184    0.7402       152
+                               Raspberry___healthy     0.8510    0.9542    0.8996       371
+                                 Soybean___healthy     0.9456    0.9945    0.9695      5090
+                           Squash___Powdery_mildew     0.9912    0.9842    0.9877      1835
+                          Strawberry___Leaf_scorch     0.8408    0.9955    0.9116      1109
+                              Strawberry___healthy     0.9911    0.9737    0.9823       456
+                           Tomato___Bacterial_spot     0.9214    0.9760    0.9479      2127
+                             Tomato___Early_blight     0.7919    0.8180    0.8047      1000
+                              Tomato___Late_blight     0.8798    0.8816    0.8807      1909
+                                Tomato___Leaf_Mold     0.9374    0.8183    0.8738       952
+                       Tomato___Septoria_leaf_spot     0.8428    0.8628    0.8527      1771
+     Tomato___Spider_mites Two-spotted_spider_mite     0.9335    0.9039    0.9185      1676
+                              Tomato___Target_Spot     0.8415    0.9003    0.8699      1404
+            Tomato___Tomato_Yellow_Leaf_Curl_Virus     0.9899    0.9903    0.9901      5357
+                      Tomato___Tomato_mosaic_virus     0.9853    0.8954    0.9382       373
+                                  Tomato___healthy     0.9892    0.9799    0.9845      1591
+
+                                          accuracy                         0.9403     54304
+                                         macro avg     0.9307    0.9099    0.9173     54304
+                                      weighted avg     0.9419    0.9403    0.9397     54304
+

@@ -31,7 +31,7 @@
    - Interactive $\alpha$ weighting slider allowing farmers to balance unit cost (₹/kg) against peer review ratings.
 
 4. **Weather Monitoring & Smart Agricultural Alerts**
-   - Live satellite meteorological feed via OpenWeatherMap API with automatic regional climate fallback.
+   - Live meteorological feed via Open-Meteo API (current conditions + 14-day WMO-coded forecast, 30-minute cache, no API key required) with automatic regional fallback.
    - Rule-based agricultural alert engine for heavy downpours (waterlogging risks), gusty winds (cereal lodging risks), frost/chilling warnings, and excessive heat stress.
 
 ---
@@ -126,7 +126,7 @@ AgriSaathi/
    cp .env.example .env
    ```
 
-   _(Optionally add your `OPENWEATHER_API_KEY` or MongoDB Atlas URI in `.env`)._
+   _(Optionally add your MongoDB Atlas URI in `.env`; weather uses Open-Meteo and requires no API key)._
 
 5. Run the FastAPI server:
 

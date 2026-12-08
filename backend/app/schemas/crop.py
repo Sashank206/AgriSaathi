@@ -44,7 +44,7 @@ class WeatherDetails(BaseModel):
     humidity: Optional[float] = None
     rainfall_estimate: Optional[float] = None
     season_detected: Optional[str] = None
-    source: str = "api"  # "openweather_live" or "seasonal_regional_normals"
+    source: str = "api"  # "open_meteo_live" or "seasonal_regional_normals"
 
 class CropRecommendationResponse(BaseModel):
     success: bool

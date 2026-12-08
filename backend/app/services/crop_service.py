@@ -201,7 +201,7 @@ class CropRecommendationService:
                 "humidity": weather_info.get("humidity_percent"),
                 "rainfall_estimate": weather_info.get("rainfall_mm"),
                 "season_detected": effective_season,
-                "source": "openweather_live" if weather_info.get("is_live_data") else "seasonal_regional_normals"
+                "source": "open_meteo_live" if weather_info.get("is_live_data") else "seasonal_regional_normals"
             }
         else:
             # Fallback normal seasonal temperature estimation for Indian sub-continent

@@ -22,8 +22,14 @@ class Settings(BaseSettings):
     MONGODB_URI: str = "mongodb://localhost:27017"
     DATABASE_NAME: str = "agrisaathi_db"
     
-    # External APIs
-    OPENWEATHER_API_KEY: str = ""
+    # External APIs (Open-Meteo - no API key required)
+    OPEN_METEO_FORECAST_URL: str = "https://api.open-meteo.com/v1/forecast"
+    OPEN_METEO_GEOCODING_URL: str = "https://geocoding-api.open-meteo.com/v1/search"
+    WEATHER_FORECAST_DAYS: int = 14
+    WEATHER_CACHE_TTL_MINUTES: int = 30
+    WEATHER_DEFAULT_CITY: str = "Delhi"
+    WEATHER_DEFAULT_LAT: float = 28.6139
+    WEATHER_DEFAULT_LON: float = 77.2090
     
     # ML paths
     DISEASE_MODEL_PATH: str = "ml/saved_models/full_plant_disease_model.keras"

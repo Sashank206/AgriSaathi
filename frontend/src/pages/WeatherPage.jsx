@@ -249,15 +249,15 @@ export default function WeatherPage() {
             </div>
           </div>
 
-          {/* 5-Day Agro-Forecast */}
+          {/* Multi-Day Agro-Forecast (up to 14 days) */}
           {weatherData.forecast && weatherData.forecast.length > 0 && (
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
               <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
                 <Calendar className="w-5 h-5 text-emerald-600" />
-                <span>5-Day Agricultural Outlook</span>
+                <span>{weatherData.forecast.length}-Day Agricultural Outlook</span>
               </h3>
 
-              <div className="grid grid-cols-1 sm:grid-cols-5 gap-3">
+              <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
                 {weatherData.forecast.map((day, idx) => (
                   <div
                     key={idx}

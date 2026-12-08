@@ -17,6 +17,7 @@ class CurrentWeather(BaseModel):
     rainfall_mm: float
     wind_speed_kmh: float
     wind_direction_deg: Optional[int] = None
+    weather_code: Optional[int] = None
     weather_condition: str
     weather_icon: str
     location_name: str
@@ -31,6 +32,8 @@ class ForecastDay(BaseModel):
     temp_min: float
     humidity: int
     pop_percent: int  # probability of precipitation
+    precipitation_mm: Optional[float] = None
+    weather_code: Optional[int] = None
     condition: str
     icon: str
     wind_speed_kmh: float

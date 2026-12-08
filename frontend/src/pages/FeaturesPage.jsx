@@ -73,7 +73,7 @@ export default function FeaturesPage() {
       tag: 'Risk Mitigation',
       highlight: false,
       description:
-        'Live weather tracking backed by OpenWeatherMap API and agro-meteorological rule engines. Evaluates temperature, humidity, wind velocity, and precipitation to generate timely agricultural hazard alerts.',
+        'Live weather tracking backed by Open-Meteo API (14-day WMO-coded forecast, no API key required) and agro-meteorological rule engines. Evaluates temperature, humidity, wind velocity, and precipitation to generate timely agricultural hazard alerts.',
       benefits: [
         'Automatic alerts for heavy rainfall / waterlogging threats',
         'High gust wind advisories to prevent lodging in tall cereal crops',

@@ -86,7 +86,7 @@ async def health_check():
             "disease_detection_cnn": "Ready (Modular weights interface)",
             "crop_recommendation": "Ready (Environmental & agro-climatic rules active)",
             "fertilizer_comparison": "Active (Standard ranking formula)",
-            "weather_alerts": "Active (OpenWeather / Ag-meteorological rule engine)"
+            "weather_alerts": "Active (Open-Meteo / Ag-meteorological rule engine)"
         }
     }
 
